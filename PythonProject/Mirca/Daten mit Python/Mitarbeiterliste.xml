@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Mitarbeiterliste>
+	<Mitarbeiter id="1">
+		<Vorname>Max</Vorname>
+		<Nachname>Mustermann</Nachname>
+		<Abteilung>IT</Abteilung>
+		<Geburtsdatum>1990-05-10</Geburtsdatum>
+		<Email>max@example.com</Email>
+	</Mitarbeiter>
+	<Mitarbeiter id="2">
+ 		<Vorname>Anna</Vorname>
+ 		<Nachname>Müller</Nachname>
+ 		<Abteilung>HR</Abteilung>
+ 		<Geburtsdatum>1985-09-15</Geburtsdatum>
+ 		<Email>lisa@example.com</Email>
+ 	</Mitarbeiter>
+	<Mitarbeiter id="3">
+ 		<Vorname>Lisa</Vorname>
+ 		<Nachname>Schmidt</Nachname>
+ 		<Abteilung>Marketing</Abteilung>
+ 		<Geburtsdatum>1992-03-20</Geburtsdatum>
+ 		<Email>anna@example.com</Email>
+ 	</Mitarbeiter>
+	<Mitarbeiter id="4">
+ 		<Vorname>Tom</Vorname>
+ 		<Nachname>Becker</Nachname>
+ 		<Abteilung>Vertrieb</Abteilung>
+ 		<Geburtsdatum>1988-11-05</Geburtsdatum>
+ 		<Email>tom@example.com</Email>
+ 	</Mitarbeiter>
+	<Mitarbeiter id="5">
+ 		<Vorname>Sarah</Vorname>
+ 		<Nachname>Wagner</Nachname>
+ 		<Abteilung>IT</Abteilung>
+ 		<Geburtsdatum>1994-07-22</Geburtsdatum>
+ 		<Email>sarah@example.com</Email>
+ 	</Mitarbeiter>
+
+<Mitarbeiter><Vorname>Mania</Vorname><Nachname>Neuzugang</Nachname><Abteilung>Datenanalyse</Abteilung><Geburtsdatum>1986-09-19</Geburtsdatum><Email>mania@example.com</Email></Mitarbeiter></Mitarbeiterliste>

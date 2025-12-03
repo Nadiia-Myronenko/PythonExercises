@@ -1,0 +1,50 @@
+[
+    {
+        "ID": 1,
+        "Vorname": "Max",
+        "Nachname": "Mustermann",
+        "Abteilung": "IT",
+        "Geburtsdatum": "1990-05-10",
+        "Email": "max@example.com"
+    },
+    {
+        "ID": 2,
+        "Vorname": "Lisa",
+        "Nachname": "Müller",
+        "Abteilung": "HR",
+        "Geburtsdatum": "1985-09-15",
+        "Email": "lisa@example.com"
+    },
+    {
+        "ID": 3,
+        "Vorname": "Anna",
+        "Nachname": "Schmidt",
+        "Abteilung": "Marketing",
+        "Geburtsdatum": "1992-03-20",
+        "Email": "anna@example.com"
+    },
+    {
+        "ID": 4,
+        "Vorname": "Tom",
+        "Nachname": "Becker",
+        "Abteilung": "Vertrieb",
+        "Geburtsdatum": "1988-11-05",
+        "Email": "tom@example.com"
+    },
+    {
+        "ID": 5,
+        "Vorname": "Sarah",
+        "Nachname": "Wagner",
+        "Abteilung": "IT",
+        "Geburtsdatum": "1994-07-22",
+        "Email": "sarah@example.com"
+    },
+    {
+        "ID": 6,
+        "Vorname": "Nadiia",
+        "Nachname": "Musterfrau",
+        "Abteilung": "IT",
+        "Geburtsdatum": "1985-01-24",
+        "Email": "nm@example.com"
+    }
+]
